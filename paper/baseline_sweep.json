@@ -1,0 +1,134 @@
+{
+ "0.0005": {
+  "test": {
+   "cases": 23,
+   "events": 62,
+   "detected": 15,
+   "detection_rate": 0.2419,
+   "fp_cases": 0,
+   "fp_per_day": 0.0,
+   "detected_by_label": {
+    "COMM_DROPOUT": 0,
+    "DQ_MISSING": 0,
+    "FALS_ENERGY": 4,
+    "GRID_INTERRUPTION": 3,
+    "GRID_SAG": 0,
+    "PHYS_BEARING_DEGRADATION": 3,
+    "PHYS_OVERLOAD": 1,
+    "SENS_BIAS": 1,
+    "SENS_DRIFT": 3,
+    "SENS_STUCK": 0
+   }
+  }
+ },
+ "0.001": {
+  "test": {
+   "cases": 39,
+   "events": 62,
+   "detected": 22,
+   "detection_rate": 0.3548,
+   "fp_cases": 1,
+   "fp_per_day": 0.077,
+   "detected_by_label": {
+    "COMM_DROPOUT": 0,
+    "DQ_MISSING": 1,
+    "FALS_ENERGY": 5,
+    "GRID_INTERRUPTION": 3,
+    "GRID_SAG": 0,
+    "PHYS_BEARING_DEGRADATION": 4,
+    "PHYS_OVERLOAD": 2,
+    "SENS_BIAS": 2,
+    "SENS_DRIFT": 4,
+    "SENS_STUCK": 1
+   }
+  }
+ },
+ "0.005": {
+  "test": {
+   "cases": 71,
+   "events": 62,
+   "detected": 29,
+   "detection_rate": 0.4677,
+   "fp_cases": 9,
+   "fp_per_day": 0.692,
+   "detected_by_label": {
+    "COMM_DROPOUT": 1,
+    "DQ_MISSING": 2,
+    "FALS_ENERGY": 5,
+    "GRID_INTERRUPTION": 3,
+    "GRID_SAG": 0,
+    "PHYS_BEARING_DEGRADATION": 4,
+    "PHYS_OVERLOAD": 2,
+    "SENS_BIAS": 3,
+    "SENS_DRIFT": 6,
+    "SENS_STUCK": 3
+   }
+  }
+ },
+ "0.01": {
+  "test": {
+   "cases": 97,
+   "events": 62,
+   "detected": 32,
+   "detection_rate": 0.5161,
+   "fp_cases": 13,
+   "fp_per_day": 1.0,
+   "detected_by_label": {
+    "COMM_DROPOUT": 1,
+    "DQ_MISSING": 3,
+    "FALS_ENERGY": 6,
+    "GRID_INTERRUPTION": 3,
+    "GRID_SAG": 0,
+    "PHYS_BEARING_DEGRADATION": 4,
+    "PHYS_OVERLOAD": 2,
+    "SENS_BIAS": 3,
+    "SENS_DRIFT": 6,
+    "SENS_STUCK": 4
+   }
+  }
+ },
+ "0.02": {
+  "test": {
+   "cases": 136,
+   "events": 62,
+   "detected": 37,
+   "detection_rate": 0.5968,
+   "fp_cases": 19,
+   "fp_per_day": 1.462,
+   "detected_by_label": {
+    "COMM_DROPOUT": 1,
+    "DQ_MISSING": 4,
+    "FALS_ENERGY": 6,
+    "GRID_INTERRUPTION": 3,
+    "GRID_SAG": 0,
+    "PHYS_BEARING_DEGRADATION": 5,
+    "PHYS_OVERLOAD": 2,
+    "SENS_BIAS": 4,
+    "SENS_DRIFT": 7,
+    "SENS_STUCK": 5
+   }
+  }
+ },
+ "0.05": {
+  "test": {
+   "cases": 255,
+   "events": 62,
+   "detected": 47,
+   "detection_rate": 0.7581,
+   "fp_cases": 30,
+   "fp_per_day": 2.308,
+   "detected_by_label": {
+    "COMM_DROPOUT": 4,
+    "DQ_MISSING": 6,
+    "FALS_ENERGY": 6,
+    "GRID_INTERRUPTION": 3,
+    "GRID_SAG": 2,
+    "PHYS_BEARING_DEGRADATION": 5,
+    "PHYS_OVERLOAD": 3,
+    "SENS_BIAS": 6,
+    "SENS_DRIFT": 7,
+    "SENS_STUCK": 5
+   }
+  }
+ }
+}

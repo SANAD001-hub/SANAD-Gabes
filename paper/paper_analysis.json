@@ -1,0 +1,96 @@
+{
+ "val": {
+  "n_cases": 36,
+  "n_decided": 34,
+  "n_uncertain": 2,
+  "leading_acc_all": 0.9444,
+  "acc_decided": 1.0,
+  "leading_acc_uncertain": 0.0,
+  "ece_raw": 0.1615,
+  "ece_cal": 0.0577,
+  "mean_conf_decided": 0.9389,
+  "tiers": {
+   "APPROVAL": 18,
+   "AUTO": 11,
+   "IMMEDIATE": 7
+  },
+  "abstain_reasons": {
+   "LOW_CONFIDENCE": 2,
+   "LOW_MARGIN": 2
+  },
+  "uncertain_by_truth": {
+   "PHYSICAL_EQUIPMENT_FAULT": 1,
+   "GRID_EVENT": 1
+  }
+ },
+ "test": {
+  "n_cases": 70,
+  "n_decided": 60,
+  "n_uncertain": 10,
+  "leading_acc_all": 0.9571,
+  "acc_decided": 1.0,
+  "leading_acc_uncertain": 0.7,
+  "ece_raw": 0.1984,
+  "ece_cal": 0.0784,
+  "mean_conf_decided": 0.9284,
+  "tiers": {
+   "APPROVAL": 26,
+   "IMMEDIATE": 25,
+   "AUTO": 19
+  },
+  "abstain_reasons": {
+   "LOW_MARGIN": 6,
+   "FEW_REDUNDANT_PATHS": 4,
+   "LOW_CONFIDENCE": 4,
+   "OUT_OF_DISTRIBUTION": 2
+  },
+  "uncertain_by_truth": {
+   "CORRUPTION_FALSIFICATION": 3,
+   "SENSOR_FAULT": 3,
+   "BIAS_MISCALIBRATION": 2,
+   "COMMUNICATION_PROBLEM": 1,
+   "GRID_EVENT": 1
+  }
+ },
+ "trusted_stream_test": {
+  "columns": [
+   "trust_meter",
+   "trust_energy",
+   "trust_relay",
+   "trust_rtd",
+   "trust_speed",
+   "trust_acc_de",
+   "trust_acc_nde",
+   "trust_ambient"
+  ],
+  "label_share": {
+   "VERIFIED": 0.91855,
+   "SUSPECT": 0.05488,
+   "ESTIMATED": 0.021,
+   "QUARANTINED": 0.00557
+  },
+  "n_values": 411840
+ },
+ "audit": {
+  "entries": 148,
+  "verify": [
+   true,
+   "chain intact (148 entries)"
+  ],
+  "tamper_entry_10": [
+   false,
+   10,
+   "entry 10: content hash mismatch (entry was modified)"
+  ]
+ },
+ "latency": {
+  "note": "wall-clock timings; vary between machines and runs",
+  "stage_a_total_s": 9.162,
+  "stage_a_per_minute_cycle_ms": 0.1136,
+  "decision_ms_p50": 6.706,
+  "decision_ms_p95": 9.097,
+  "stage_bc_total_s": 1.114,
+  "outputs_s": 9.756,
+  "n_cases": 147
+ }
+}
